@@ -1,5 +1,8 @@
-First you must go into 
+First you must go into
+cd pan.tw.gg/
+cd HomeWork
 
+Then You Can Start!
 
 
 How to commit my homework:

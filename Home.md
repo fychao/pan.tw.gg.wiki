@@ -1,1 +1,1 @@
-Welcome to the pan.tw.gg wiki!
+![I Love Coding](http://giphy.com/gifs/coding-vo6h46NUgExPy)

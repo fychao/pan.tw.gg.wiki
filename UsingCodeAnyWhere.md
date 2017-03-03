@@ -29,6 +29,7 @@
 
 ![](https://snag.gy/p1QMie.jpg)
 
-### 4.3 編譯
+### 4.3 編譯 & run
 
-just `make ex15` 
+例如： `make ex15` & `./ex15`
+![](https://snag.gy/pK5C4y.jpg)
